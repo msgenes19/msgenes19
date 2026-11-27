@@ -17,8 +17,7 @@ from the Broad Center for Mendelian Genomics.
 **2. Calibration of in-frame indel predictors**
 *Calibration of in-frame indel variant effect predictors for clinical
 variant classification.*
-Abderrazzaq H, Singh M, Babb L, Bergquist T, Brenner SE, Pejaver V,
-O'Donnell-Luria A, Radivojac P. bioRxiv 2026.
+Abderrazzaq H, Singh M, Babb L, Bergquist T, et al. bioRxiv 2026.
 https://doi.org/10.64898/2026.04.15.718599
 
 Calibration of eight computational tools for scoring in-frame insertions
