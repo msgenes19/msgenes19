@@ -20,7 +20,7 @@ variant classification.*
 Abderrazzaq H, Singh M, Babb L, Bergquist T, et al. bioRxiv 2026.
 https://doi.org/10.64898/2026.04.15.718599
 
-Calibration of eight computational tools for scoring in-frame insertions
+Calibration of computational tools for scoring in-frame insertions
 and deletions against ACMG/AMP evidence levels, including analysis of
 in-frame indels per individual in rare disease probands.
 
